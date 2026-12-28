@@ -1,5 +1,6 @@
 // IA pura (sin dependencias del juego): red neuronal + algoritmo genetico, y modo "ruta".
 #pragma once
+#undef IN
 #include <algorithm>
 #include <array>
 #include <cmath>
