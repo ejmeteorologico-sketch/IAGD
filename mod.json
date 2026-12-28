@@ -1,0 +1,20 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "tunombre.ia_trainer",
+    "name": "Entrenador IA",
+    "version": "v1.0.0",
+    "developer": "TuNombre",
+    "description": "Entrena una IA para que juegue tus niveles (no guarda progreso).",
+    "settings": {
+        "modo": {
+            "type": "string", "name": "Modo de IA",
+            "description": "red = red neuronal que mira obstaculos. ruta = memoriza los clics de este nivel (mas rapido para pasarlo).",
+            "default": "red", "one-of": ["red", "ruta"]
+        },
+        "poblacion": { "type": "int", "name": "Poblacion (modo red)", "default": 40, "min": 10, "max": 200 },
+        "mutacion": { "type": "int", "name": "Mutacion %", "default": 10, "min": 1, "max": 50 },
+        "decision": { "type": "int", "name": "Ticks por decision", "default": 4, "min": 1, "max": 16 },
+        "velocidad": { "type": "int", "name": "Velocidad de entrenamiento", "default": 1, "min": 1, "max": 10 }
+    }
+}
